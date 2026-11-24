@@ -1,0 +1,15 @@
+# Power BI local files: cached data and per-user settings
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/.pbi/*.abf
+
+# Source data is not published
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
