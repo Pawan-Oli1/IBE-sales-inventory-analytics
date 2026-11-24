@@ -44,4 +44,14 @@ Likelihood and impact are rated Low, Medium or High, so the biggest risks stand 
 
 ## Decisions
 
-| ID |
+| ID | Decision | Why | Decided by |
+|---|---|---|---|
+| D1 | Stock status uses days of stock left as well as the reorder point | A fixed reorder point ignores how fast a product sells | Team lead |
+| D2 | Shared sales are split evenly between sellers | No seller is counted twice, and seller credit adds up to revenue | Team lead |
+| D3 | Revenue is reported after returns | It matches the money the business actually kept | Team lead |
+| D4 | Stock is treated as one shared pool | Stock arrivals are not recorded by location | Team lead |
+| D5 | Urgent = 14 days or fewer; Reorder only under 30 days | 14 days is about the restock time (A3); 30 days avoids ordering products that will last | Team lead |
+| D6 | The report shows rep IDs, not seller names | Protects sellers' privacy (NFR-04) | Team lead |
+| D7 | The report supports the reorder decision; placing orders stays a manual step | Keeps the project within its [scope](01-project-charter.md#scope) | Team lead |
+
+Related: [Project charter](01-project-charter.md) · [Stakeholders](02-stakeholders.md) · [Requirements](04-requirements.md) · [Business rules](05-business-rules.md) · [Data dictionary](06-data-dictionary.md) · [UAT test cases](08-uat-test-cases.md)

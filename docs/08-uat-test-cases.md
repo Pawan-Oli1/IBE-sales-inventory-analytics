@@ -4,7 +4,7 @@
 
 ## Before you start
 
-- **Where tests run:** on the local Power BI project. This repository contains only the DAX measures file, not the full project or the data.
+- **Where tests run:** on the local Power BI project. This repository contains only documentation and screenshots, not the Power BI project, the DAX measures or the data.
 - **Full season:** expected values are for the full 2024 season with all filters cleared, unless a step says otherwise.
 - **Excel comparison:** tests marked *(Excel)* compare the report with sums calculated in the source workbook.
 - **Test copy:** tests marked *(Test copy)* need changed data. **Never edit the real workbook.** Instead:

@@ -8,7 +8,7 @@
 
 ## Background
 
-The company sold six products (Bundle, Gloves, Window Breaker, Ice Scraper, Jumper Cables, Bag) through four channels: Online, In-Person, a campus store (CSU) and a mall pop-up. Sales, stock receipts and product costs were kept in separate Excel sheets.
+The company sold six products (Bundle, Gloves, Window Breaker, Ice Scraper, Jumper Cable, Bag) through four channels: Online, In-Person, a campus store (CSU) and a mall pop-up. Sales, stock receipts and product costs were kept in separate Excel sheets.
 
 ## Problem statement
 
@@ -21,22 +21,22 @@ The company sold six products (Bundle, Gloves, Window Breaker, Ice Scraper, Jump
 
 | ID | Objective | Measure of success |
 |---|---|---|
-| O1 | One trusted source for revenue, gross profit and margin | Report totals reconcile 100% to the sales log |
+| O1 | One trusted source for revenue, gross profit and margin | Report totals match the Excel totals exactly |
 | O2 | Flag every selling product at risk of running out before it does | Every product gets a stock status; at-risk products are listed first |
-| O3 | Show cash tied up in stock that is not selling | Dead-stock value at cost is visible on Inventory Health |
+| O3 | Show cash tied up in stock that is not selling | The value of unsold stock is visible on Inventory Health |
 | O4 | Show channel and seller performance with fair credit for shared sales | Seller credit for every sale adds up to that sale's revenue |
 
 ## Scope
 
 **In scope**
 - The 2024 selling season: 6 products, 4 channels
-- Sales, customer returns, stock receipts and seller credit
-- A Power BI semantic model and a 4-page report (Sales Overview, Inventory Health, Channels & Team, Product detail drillthrough)
+- Sales, customer returns (returned items go back into stock), stock arrivals and seller credit
+- A Power BI model and a 4-page report: Sales Overview, Inventory Health, Channels & Team, and Product detail (opened by right-clicking a product)
 
 **Out of scope**
 - Demand forecasting
-- Placing supplier orders
-- Stock counts per location (receipts are not recorded by location)
+- Placing supplier orders: the report supports the reorder decision; Operations still places orders by hand, outside the report
+- Stock counts per location (stock arrivals are not recorded by location)
 - Commission or payroll calculations
 - Live point-of-sale integration
 
