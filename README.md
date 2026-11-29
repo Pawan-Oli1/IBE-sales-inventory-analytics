@@ -4,12 +4,11 @@ Business analysis documentation and report screenshots for a Power BI sales and 
 
 ![Sales Overview](screenshots/01-sales-overview.png)
 
-## Video walkthrough ![Video Walkthrough]([screenshots/01-sales-overview.png](https://youtu.be/n8KQ9Nu262o))
+## Video walkthrough
 
-*A short tour of the report: filters, tooltips, and drill-through.*
+*A short tour of the report: filters, tooltips and drill-through. Click the image to watch it on YouTube.*
 
-
-
+[![Watch the video walkthrough on YouTube](https://img.youtube.com/vi/n8KQ9Nu262o/hqdefault.jpg)](https://youtu.be/n8KQ9Nu262o)
 ## At a glance
 
 | Revenue | Gross profit | Margin | Sales | Units |
